@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@videojs/generator-helpers": "^3.2.0",
-    "rollup": "^2.79.1",
+    "rollup": "^2.80.0",
     "videojs-generator-verify": "^4.0.1",
     "videojs-standard": "^9.0.1"
   },
@@ -56,5 +56,27 @@
     "hooks": {
       "pre-commit": "lint-staged"
     }
+  },
+  "overrides": {
+    "handlebars": "^4.7.9",
+    "semver": "^7.6.0",
+    "underscore": "^1.13.8",
+    "lodash": "^4.18.1",
+    "braces": "^3.0.3",
+    "cross-spawn": "^7.0.6",
+    "flatted": "^3.4.2",
+    "minimatch": "^10.0.0",
+    "picomatch": "^4.0.4",
+    "yaml": "^2.9.0",
+    "tmp": "^0.2.5",
+    "rollup": "^2.80.0",
+    "serialize-javascript": "^7.0.5",
+    "ajv": "^8.20.0",
+    "js-yaml": "^4.1.1",
+    "micromatch": "^4.0.8",
+    "@babel/traverse": "^7.29.0",
+    "@babel/helpers": "^7.29.2",
+    "@babel/runtime": "^7.29.2",
+    "@babel/plugin-transform-modules-systemjs": "^7.29.4"
   }
 }
